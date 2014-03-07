@@ -5,6 +5,7 @@ Welcome to the kintaikanri wiki!
 開発
 ----------------------------------------
 * [開発環境の構築手順](https://github.com/shinkasystems/kintaikanri/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89%E6%89%8B%E9%A0%86)
+* [開発フロー](https://github.com/shinkasystems/kintaikanri/wiki/%E9%96%8B%E7%99%BA%E3%83%95%E3%83%AD%E3%83%BC)
 
 試験
 ----------------------------------------
